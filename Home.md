@@ -1,1 +1,1 @@
-Welcome to our first blog.
+Welcome to our first blog project.
